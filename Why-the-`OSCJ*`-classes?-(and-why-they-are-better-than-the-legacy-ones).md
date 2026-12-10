@@ -8,7 +8,6 @@ The project now ships two OSC APIs side by side:
 | Main classes | `OSCMessage`, `OSCBundle`, `OSCServer`, `OSCParser` | `OSCJMessage`, `OSCJBundle`, `OSCJSender`, `OSCJReceiver`, `OSCJDecoder`, `OSCJEncoder` |
 | Model | arrays + extension methods on core classes | real objects with a small, explicit protocol |
 
-The `OSCJ` prefix means both can be loaded in the same image with no clash. The legacy classes are untouched, and the default Metacello group still loads only them. Nothing breaks for existing users.
 
 ## The problem with the legacy design
 
